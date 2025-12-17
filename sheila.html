@@ -1,0 +1,290 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gen Z Developers</title>
+
+  <style>
+  *{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+  }
+
+  body{
+    background:url('pag.jpg') center/cover no-repeat fixed;
+    color:#ffa20c;
+    line-height:1.6;
+    transition:background 0.4s ease,color 0.3s ease;
+  }
+
+  body[data-theme="dark"]{
+    background:url('NI.jpg') center/cover no-repeat fixed;
+    color:#eee;
+  }
+
+  /* ===== NAVBAR ===== */
+  .navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 60px;
+    position:sticky;
+    top:0;
+    z-index:1000;
+    background:rgba(255, 255, 255, 0.9);
+    box-shadow:0 2px 6px rgba(0,0,0,0.1);
+  }
+
+  body[data-theme="dark"] .navbar{
+    background:url('NI.JPG');
+  }
+
+  .logo{
+    font-size:28px;
+    font-weight:bold;
+    color:orange;
+  }
+
+  .menu{
+    display:flex;
+    align-items:center;
+    flex-wrap:wrap;
+  }
+
+  .menu a{
+    margin:0 15px;
+    text-decoration:none;
+    font-weight:600;
+    color:#111;
+    transition:color 0.3s;
+  }
+
+  body[data-theme="dark"] .menu a{color:#ff9410;}
+  .menu a:hover{color:rgb(223,153,14);}
+
+  /* ===== DROPDOWN ===== */
+  .dropdown{
+    position:relative;
+    margin:0 15px;
+  }
+
+  .dropdown-btn{
+    font-weight:600;
+    cursor:pointer;
+    color:#111;
+  }
+
+  body[data-theme="dark"] .dropdown-btn{color:#ff8d0b;}
+
+  .dropdown-content{
+    display:none;
+    position:absolute;
+    top:30px;
+    background:#fff;
+    min-width:180px;
+    border-radius:8px;
+    overflow:hidden;
+    box-shadow:0 4px 15px rgba(0,0,0,0.2);
+  }
+
+  body[data-theme="dark"] .dropdown-content{
+    background:url('NI.JPG');
+  }
+
+  .dropdown-content a{
+    display:block;
+    padding:12px 15px;
+    color:#111;
+  }
+
+  body[data-theme="dark"] .dropdown-content a{color:#eee;}
+
+  .dropdown-content a:hover{
+    background:#000;
+    color:#fff;
+  }
+
+  .dropdown:hover .dropdown-content{display:block;}
+
+  /* ===== SHEILA SPECIAL ===== */
+  .sheila{
+    color:#d9065a !important;
+    font-weight:700;
+  }
+
+  /* ===== HERO ===== */
+  .hero{
+    text-align:center;
+    padding:100px 20px 60px;
+    background:rgba(0,0,0,0.4);
+    color:#fff;
+  }
+
+  .hero h1{
+    font-size:48px;
+    color:orange;
+    margin-bottom:20px;
+  }
+
+  .hero p{
+    max-width:700px;
+    margin:auto;
+    font-size:1.2rem;
+  }
+
+  /* ===== CONTENT ===== */
+  .container{
+    width:90%;
+    max-width:1200px;
+    margin:60px auto;
+  }
+
+  .coder-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:40px;
+  }
+
+  .coder-card{
+    background:#fff;
+    border-radius:20px;
+    overflow:hidden;
+    text-align:center;
+    box-shadow:0 8px 20px rgba(0,0,0,0.15);
+    transition:transform 0.3s, box-shadow 0.3s;
+  }
+
+  body[data-theme="dark"] .coder-card{
+    background:url('NI.JPG');
+    color:#000;
+    box-shadow:0 8px 20px rgb(77,255,28);
+  }
+
+  .coder-card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 16px 30px rgba(0,0,0,0.25);
+  }
+
+  .coder-card video{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+  }
+
+  .coder-card p{
+    padding:15px;
+    font-weight:600;
+  }
+
+  /* ===== FOOTER ===== */
+  footer{
+    text-align:center;
+    padding:30px 20px;
+    background:#222;
+    color:#eee;
+    margin-top:50px;
+  }
+
+  body[data-theme="dark"] footer{
+    background:url('NI.JPG');
+    color:#000;
+  }
+
+  /* ===== RESPONSIVE ===== */
+  @media(max-width:768px){
+    .navbar{padding:15px 20px;}
+    .hero h1{font-size:32px;}
+    .coder-card video{height:180px;}
+  }
+  </style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<div class="navbar">
+  <div class="logo">EASY</div>
+  <div class="menu">
+    <a href="sheila.html">HOME</a>
+    <a href="ABOUT US.HTML">ABOUT</a>
+    <a href="sev.html">SERVICE</a>
+    <a href="contact us.html">CONTACT</a>
+
+    <div class="dropdown">
+      <span class="dropdown-btn">PROJECTS</span>
+      <div class="dropdown-content">
+        <a href="cal.html">Simple Calculator</a>
+        <a href="sc.html">Scientific Calculator</a>
+      </div>
+    </div>
+
+    <div class="dropdown">
+      <span class="dropdown-btn">HELP</span>
+      <div class="dropdown-content">
+        <a href="qeution.html">QUESTION</a>
+        <a href="text area.html">COMMANDS</a>
+      </div>
+    </div>
+
+    <!-- SHEILA -->
+    <div class="dropdown">
+      <span class="dropdown-btn sheila">Sheila ❤️</span>
+      <div class="dropdown-content">
+        <a href="#">Dear Sheila 💖</a>
+        <a href="#">I like your smile</a>
+        <a href="#">You are amazing beautiful</a>
+        <a href="#">I wanna you to be my girlfriend ❤️</a>
+      </div>
+    </div>
+
+    <button class="theme-toggle" onclick="toggleTheme()">🌙</button>
+  </div>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+  <h1>Welcome to EASY Developers</h1>
+  <p>We are a team of professional developers helping clients bring ideas to life using modern technology.</p>
+</section>
+
+<!-- CONTENT -->
+<div class="container">
+  <div class="coder-grid">
+    <div class="coder-card"><video src="contact us.mp4" autoplay muted loop></video><p>WEB APPLICATION</p></div>
+    <div class="coder-card"><video src="wt.mp4" autoplay muted loop></video><p>GAME APPLICATION</p></div>
+    <div class="coder-card"><video src="sheila.mp4" autoplay muted loop></video><p>SERVICE APPLICATION</p></div>
+    <div class="coder-card"><video src="zt.mp4" autoplay muted loop></video><p>MOBILE APPLICATION</p></div>
+    <div class="coder-card"><video src="pt.mp4" autoplay muted loop></video><p>WEB APPLICATION</p></div>
+    <div class="coder-card"><video src="WORKS.mp4" autoplay muted loop></video><p>GAME</p></div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <p>&copy; 2025 Gen Z Developers</p>
+  <p>Created by Easy</p>
+</footer>
+
+<script>
+function toggleTheme(){
+  const body=document.body;
+  const btn=document.querySelector('.theme-toggle');
+  const dark=body.getAttribute('data-theme')==='dark';
+
+  if(dark){
+    body.removeAttribute('data-theme');
+    btn.textContent='🌙';
+  }else{
+    body.setAttribute('data-theme','dark');
+    btn.textContent='☀️';
+  }
+}
+</script>
+
+</body>
+</html>
+```
